@@ -1,0 +1,71 @@
+
+
+body {
+  font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+    font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+}
+
+
+#B{
+    color:rgb(255, 0, 0);
+}
+#M{
+    color:rgb(8, 0, 255);
+}
+#W{
+    color: antiquewhite;
+    
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 30;
+    background: rgba(5, 5, 5, 0.8);
+    backdrop-filter: blur(10px);
+}
+
+
+
+
+      .navbar .logo {
+        font-size: 1.5em;
+        font-weight: 900;
+        letter-spacing: 3px;
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+      }
+
+      .nav-links li {
+        margin: 0 15px;
+      }
+
+      .nav-links a {
+        color: #00418b;
+        text-decoration: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 20px;
+        transition: 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: #1e90ff;
+      }
+
+
+
+
+
+
